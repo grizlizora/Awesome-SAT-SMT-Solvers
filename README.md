@@ -18,6 +18,7 @@ This repository collects open-source tools, papers, benchmarks, and tutorials to
 
 | Solver | Description | GitHub / Website | Paper |
 |:--------|:-------------|:----------------|:-------|
+| **np-opt** | Hybrid Rust/C SAT portfolio extending Kissat with allostatic LBD knee governance, Kuramoto rephasing, and lock-free unit sharing. | [github.com/grizlizora/np-opt](https://github.com/grizlizora/np-opt) | Open-source MIT release (v0.2.0, 2026) |
 | **MiniSat** | Classic minimalistic CDCL SAT solver; widely used in research. | [github.com/niklasso/minisat](https://github.com/niklasso/minisat) | *An extensible SAT-solver* (Eén & Sörensson, 2003) |
 | **Glucose** | Derived from MiniSat; focuses on clause learning and restart strategies. | [github.com/audemard/glucose](https://github.com/audemard/glucose) | *Predicting Learnt Clauses Quality in Modern SAT Solvers* (Audemard & Simon, 2009) |
 | **Lingeling** | Advanced CDCL solver optimized for sequential solving. | [fmv.jku.at/lingeling](https://fmv.jku.at/lingeling) | *Lingeling, Plingeling and Treengeling entering the SAT competition 2013* (Biere, 2013) |
